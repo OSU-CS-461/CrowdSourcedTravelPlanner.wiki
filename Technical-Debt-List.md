@@ -39,3 +39,6 @@
 </tr>
 </tbody>
 </table>
+
+<h2>Technical Debt Management Strategy</h2>
+<p>We will update this ongoing document within our project wiki every time Sprint Planning has its meeting. We prioritized important tasks, like missing requirements that are too important to ignore. Meanwhile, "stretch goals" are not-so-important, so they are relegated to secondary priority. Scrum roles have been rotated every time a new sprint comes, so we make sure the core MVP will work as best as possible. If we eagerly continue to look on various problems and find how to solve them, we will be able to keep the project on track before it spins into chaotic spirals.</p>
