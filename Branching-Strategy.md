@@ -60,6 +60,3 @@ After a PR is approved:
 
 * The project is automatically deployed through Render if all checks pass
 
-**Why This Strategy Helps**
-
-This branching strategy helps the team stay organized and avoid confusion while working on the project at the same time. Keeping new work in feature branches makes the codebase more modular, since each branch focuses on one specific task or change. This separation makes debugging easier because when something breaks, it is clearer which pull request is affecting the issue. Using pull requests and reviews allows team members to check changes before they are merged to help catch mistakes early. Regularly pulling updates from main into feature branches also helps prevent large merge conflicts. 
